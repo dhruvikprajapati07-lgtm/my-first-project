@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cake & Coffee Cafe — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="promo-bar" id="promoBar" role="region" aria-label="Special offer">
+    <div class="promo-inner">
+      <div class="promo-text">Limited time: Get 15% off orders over ₹1000 — use code <strong>SPRING15</strong></div>
+      <div class="promo-actions">
+        <a class="btn btn-primary" href="menu.html">Order Now</a>
+        <button class="promo-close" aria-label="Dismiss offer">&times;</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <div class="logo">Cake & Coffee Cafe</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">MindBlog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" role="banner">
+    <div class="container">
+      <div class="brand">Cake & Coffee Cafe</div>
+      <div class="tag">Handcrafted cakes and single‑origin coffee. Fresh daily, served with care.</div>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/917878787878?text=Hi%20I%20want%20to%20order">Order Now</a>
+        <a class="btn btn-secondary" href="menu.html">View Menu</a>
+      </div>
+    </div>
+  </header>
+
+  <!--
+    To use your uploaded cafe photo in the hero, save the image file as:
+      images/hero-cafe.jpg
+    (recommended size ~1600x800px or wider). The hero will automatically use it.
+  -->
+
+  <div class="featured" aria-hidden="false">
+    <div class="item">
+      <img src="chocolate-cake.jpg" alt="Signature chocolate cake">
+      <div><h4>Signature Chocolate</h4><p>Decadent ganache, best seller</p></div>
+    </div>
+    <div class="item">
+      <img src="latte.jpg" alt="Velvet latte">
+      <div><h4>Velvet Latte</h4><p>Silky milk, single-origin espresso</p></div>
+    </div>
+    <div class="item">
+      <img src="baguette.jpg" alt="Fresh breads">
+      <div><h4>Fresh Breads</h4><p>Baked daily, rustic loaves</p></div>
+    </div>
+  </div>
+
+  <main class="container" role="main">
+    <section class="section" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Featured Menu</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="chocolate1-cake.jpg" alt="Chocolate Indulgence">
+          <div class="card-body">
+            <h3>Chocolate Indulgence</h3>
+            <p>Layers of moist chocolate sponge with silky ganache.</p>
+            <div class="price">₹500</div>
+            <div style="display:flex;gap:8px;">
+              <a class="btn btn-primary" href="https://wa.me/917878787878?text=Order%20Chocolate%20Indulgence">Order</a>
+              <a class="btn btn-secondary" href="mailto:SweetTreat@gmail.com?subject=Chocolate%20Indulgence%20Inquiry">Ask</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="vanilla-cake.jpg" alt="Vanilla Dream">
+          <div class="card-body">
+            <h3>Vanilla Dream</h3>
+            <p>Classic vanilla sponge with silky buttercream.</p>
+            <div class="price">₹450</div>
+            <div style="display:flex;gap:8px;">
+              <a class="btn btn-primary" href="https://wa.me/917878787878?text=Order%20Vanilla%20Dream">Order</a>
+              <a class="btn btn-secondary" href="mailto:SweetTreat@gmail.com?subject=Vanilla%20Dream%20Inquiry">Ask</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="strawberry.jpg" alt="Strawberry Shortcake">
+          <div class="card-body">
+            <h3>Strawberry Shortcake</h3>
+            <p>Fresh strawberries, light sponge, whipped cream.</p>
+            <div class="price">₹520</div>
+            <div style="display:flex;gap:8px;">
+              <a class="btn btn-primary" href="https://wa.me/917878787878?text=Order%20Strawberry%20Shortcake">Order</a>
+              <a class="btn btn-secondary" href="mailto:SweetTreat@gmail.com?subject=Strawberry%20Shortcake%20Inquiry">Ask</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="gallery-heading">
+      <h2 id="gallery-heading">Gallery</h2>
+      <div class="gallery">
+        <img src="baked-goods.jpg" alt="Baked goods">
+        <img src="cafe-interior.jpg" alt="Cafe interior">
+        <img src="pastries.jpg" alt="Pastries">
+        <img src="coffee-beans.jpg" alt="Coffee beans">
+        <img src="cake-slice.jpg" alt="Cake slice">
+        <img src="chocolate-cake.jpg" alt="Chocolate cake">
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="testimonials-heading">
+      <h2 id="testimonials-heading">What People Say</h2>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;">
+        <div style="background:#fff;padding:16px;border-radius:10px;max-width:320px;box-shadow:0 8px 20px rgba(0,0,0,0.06);">
+          <p style="color:var(--muted)">"Best coffee in town and the chocolate cake is heavenly."</p><strong>— Asha R.</strong>
+        </div>
+        <div style="background:#fff;padding:16px;border-radius:10px;max-width:320px;box-shadow:0 8px 20px rgba(0,0,0,0.06);">
+          <p style="color:var(--muted)">"Friendly staff, fresh bread every morning."</p><strong>— Rohit M.</strong>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;">
+      <div>© 2025 Cake & Coffee Cafe</div>
+      <div>Contact: <a href="mailto:SweetTreat@gmail.com">SweetTreat@gmail.com</a> | <a href="https://wa.me/917878787878">WhatsApp</a></div>
+    </div>
+  </footer>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

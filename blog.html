@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MindBlog — Cake & Coffee Cafe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="promo-bar" id="promoBar" role="region" aria-label="Special offer">
+    <div class="promo-inner">
+      <div class="promo-text">Limited time: Get 15% off orders over ₹1000 — use code <strong>SPRING15</strong></div>
+      <div class="promo-actions">
+        <a class="btn btn-primary" href="menu.html">Order Now</a>
+        <button class="promo-close" aria-label="Dismiss offer">&times;</button>
+      </div>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <div class="nav-inner">
+      <div class="logo">Cake & Coffee Cafe</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">MindBlog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="background:linear-gradient(0deg, rgba(20,10,5,0.18), rgba(20,10,5,0.12)), url('images/cafe-interior.jpg') center/cover no-repeat;">
+    <div class="container">
+      <div class="brand">MindBlog</div>
+      <div class="tag">Recipes, behind the scenes, and cafe stories.</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Latest Posts</h2>
+      <div class="blog-list">
+        <article class="post">
+          <img src="chocolate-cake.jpg" alt="Post image">
+          <div class="meta">
+            <h3>How We Make Our Signature Chocolate Cake</h3>
+            <p style="color:var(--muted)">A behind-the-scenes look at ingredients, technique, and tips to bake at home.</p>
+            <a class="btn btn-secondary" href="mailto:SweetTreat@gmail.com?subject=Blog%20Post%20Request">Read More</a>
+          </div>
+        </article>
+
+        <article class="post">
+          <img src="latte.jpg" alt="Post image">
+          <div class="meta">
+            <h3>Perfecting Latte Art at Home</h3>
+            <p style="color:var(--muted)">Simple steps to improve milk texture and create basic latte patterns.</p>
+            <a class="btn btn-secondary" href="mailto:SweetTreat@gmail.com?subject=Blog%20Post%20Request">Read More</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 Cake & Coffee Cafe</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
